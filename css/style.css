@@ -1,0 +1,794 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: antiquewhite;
+    margin: 0;
+    padding: 0;
+}
+
+.topbotton {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 200;
+}
+
+@keyframes slide {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(100%);
+    }
+}
+
+.slide {
+    overflow: hidden;
+}
+
+.slideheading {
+    /* animation: 10s slide infinite ; */
+    animation: 15s slide infinite linear;
+}
+
+.navigator {
+    background-color: white;
+    width: 100%;
+    height: 100px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    font-size: 1.5rem;
+    /* rem default value 16px so 16 * 1.5 = 24px; */
+
+}
+
+.navigator img {
+    height: 100px;
+    width: 200px;
+    margin-left: 50px;
+}
+
+.navigator ul {
+    float: right;
+    font-size: 30px;
+    font-style: italic;
+    word-spacing: 100px;
+    margin-right: 50px;
+}
+
+.navigator ul li {
+    display: inline;
+}
+
+.navigator ul li a {
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+    text-decoration: underline !important;
+}
+
+.container {
+    min-height: 80vh;
+    /* vh means viewport height ; */
+    width: 90%;
+    border: 8px solid rgb(129, 187, 174);
+    margin: 4rem;
+    border-radius: 5px;
+    box-shadow: 10px 10px 35px rgba(0, 0, 0.5, 1);
+    position: relative;
+    /* background: url("images/home2.jpeg") center/cover fixed no-repeat; */
+    background: url("home1.jpg") center/cover fixed no-repeat;
+}
+
+.btn-left {
+    position: absolute;
+    font-size: large;
+    top: 50%;
+    left: -1%;
+    background-color: white;
+    padding: .4em .6em;
+    border-radius: 2em;
+    transform: translateY(calc(-50%));
+    cursor: pointer;
+}
+
+.btn-right {
+    position: absolute;
+    font-size: large;
+    top: 50%;
+    right: -1%;
+    background-color: white;
+    padding: .4em .6em;
+    border-radius: 2em;
+    transform: translateY(calc(-50%));
+    cursor: pointer;
+}
+
+.container h1 {
+    font-size: 2em;
+    font-weight: bolder;
+    font-style: italic;
+    font-stretch: extra-expanded;
+    letter-spacing: .2em;
+    text-align: center;
+    margin-left: -700px;
+    margin-top: 200px;
+    text-shadow: 5px 5px 2px gray;
+}
+
+.product h1 {
+    font-size: 2em;
+    font-weight: bolder;
+    font-style: italic;
+    font-stretch: extra-expanded;
+    letter-spacing: .2em;
+    text-align: center;
+    text-shadow: 5px 5px 2px gray;
+}
+
+.p1 {
+    min-height: 60vh;
+    width: 20%;
+    border: 8px solid rgb(129, 187, 174);
+    margin-left: 7%;
+    border-radius: 5px;
+    box-shadow: 10px 10px 35px rgba(0, 0, 0.5, 1);
+    position: relative;
+    /* background: url("shirt.jpg") center no-repeat;  */
+    /* background: url("home1.jpg") center/cover fixed no-repeat; */
+    background: url('shirt.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    /* transition: width 2s ,height 2s, transform 5s , font-size 3s; */
+    /* background-attachment: fixed; */
+    /* background-size: cover; */
+}
+
+.p1:hover,
+.p2:hover,
+.p3:hover,
+.p4:hover,
+.p5:hover,
+.p6:hover {
+    min-height: 63vh;
+    width: 22%;
+    height: 300px;
+    transition: width 2s, height 2s, transform 5s, font-size 3s;
+    /* transform: rotate(360deg); */
+
+}
+
+.product h2 {
+    background-color: white;
+    color: blue;
+    text-align: center;
+    margin-top: 100%;
+}
+
+.product h4 {
+    background-color: white;
+    text-align: center;
+    color: red;
+    font-size: 20px;
+}
+
+.product h3 {
+    background-color: white;
+    text-align: center;
+    color: green;
+    font-size: 25px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+
+/* .p1 img{
+    width:100%;
+    min-height: 60vh;
+
+} */
+.p2 {
+    min-height: 60vh;
+    width: 20%;
+    border: 8px solid rgb(129, 187, 174);
+    margin: 4rem auto;
+    margin-top: -460px;
+    border-radius: 5px;
+    box-shadow: 10px 10px 35px rgba(0, 0, 0.5, 1);
+    position: relative;
+    background: url('Tshirt.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    /* transition: width 2s ,height 2s, transform 5s , font-size 3s; */
+    /* background: url("images/home2.jpeg") center/cover fixed no-repeat; */
+    /* background: url("home1.jpg") center/cover fixed no-repeat; */
+}
+
+/* .p2 img{
+    width:100%;
+    min-height: 60vh;
+
+} */
+.p3 {
+    float: right;
+    min-height: 60vh;
+    width: 20%;
+    border: 8px solid rgb(129, 187, 174);
+    margin-right: 7%;
+    border-radius: 5px;
+    box-shadow: 10px 10px 35px rgba(0, 0, 0.5, 1);
+    position: relative;
+    margin-top: -530px;
+    background: url('pant.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    /* transition: width 2s ,height 2s, transform 5s , font-size 3s; */
+    /* background: url("images/home2.jpeg") center/cover fixed no-repeat; */
+    /* background: url("home1.jpg") center/cover fixed no-repeat; */
+}
+
+/* .p3 img{
+    width:100%;
+    min-height: 60vh;
+
+
+} */
+.p4 {
+    min-height: 60vh;
+    width: 20%;
+    border: 8px solid rgb(129, 187, 174);
+    margin-left: 7%;
+    border-radius: 5px;
+    box-shadow: 10px 10px 35px rgba(0, 0, 0.5, 1);
+    position: relative;
+    background: url('saree.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    /* transition: width 2s ,height 2s, transform 5s , font-size 3s; */
+    /* background: url("images/home2.jpeg") center/cover fixed no-repeat; */
+    /* background: url("home1.jpg") center/cover fixed no-repeat; */
+}
+
+/* .p4 img{
+    width:100%;
+    min-height: 60vh;
+
+} */
+.p5 {
+    min-height: 60vh;
+    width: 20%;
+    border: 8px solid rgb(129, 187, 174);
+    margin: 4rem auto;
+    margin-top: -460px;
+    border-radius: 5px;
+    box-shadow: 10px 10px 35px rgba(0, 0, 0.5, 1);
+    position: relative;
+    background: url('womensmodel.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    /* transition: width 2s ,height 2s, transform 5s , font-size 3s; */
+    /* background: url("images/home2.jpeg") center/cover fixed no-repeat; */
+    /* background: url("home1.jpg") center/cover fixed no-repeat; */
+}
+
+/* .p5 img{
+    width:100%;
+    min-height: 60vh;
+
+} */
+.p6 {
+    float: right;
+    min-height: 60vh;
+    width: 20%;
+    border: 8px solid rgb(129, 187, 174);
+    margin-right: 7%;
+    border-radius: 5px;
+    box-shadow: 10px 10px 35px rgba(0, 0, 0.5, 1);
+    position: relative;
+    margin-top: -530px;
+    background: url('kids.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    /* transition: width 2s ,height 2s, transform 5s , font-size 3s; */
+    /* background: url("images/home2.jpeg") center/cover fixed no-repeat; */
+    /* background: url("home1.jpg") center/cover fixed no-repeat; */
+}
+
+/* .p6 img{
+    width:100%;
+    min-height: 60vh;
+} */
+.contuct h1 {
+    font-size: 2em;
+    font-weight: bolder;
+    font-style: italic;
+    font-stretch: extra-expanded;
+    letter-spacing: .2em;
+    text-align: center;
+    text-shadow: 5px 5px 2px gray;
+}
+
+.map iframe {
+    margin-left: 100px;
+    width: 600px;
+    height: 450px;
+}
+
+.contactdetails {
+    background-color: white;
+    float: right;
+    height: 450px;
+    width: 40%;
+    margin-right: 100px;
+    margin-top: -450px;
+}
+
+.contactdetails img {
+    height: 150px;
+    margin-left: 200px;
+}
+
+.contactdetails h4 {
+    font-size: 1.8em;
+    font-weight: bolder;
+    font-style: italic;
+    font-stretch: extra-expanded;
+    letter-spacing: .1em;
+    text-align: center;
+}
+
+#about h1 {
+    font-size: 2em;
+    font-weight: bolder;
+    font-style: italic;
+    font-stretch: extra-expanded;
+    letter-spacing: .2em;
+    text-align: center;
+    text-shadow: 5px 5px 2px gray;
+}
+
+.about_container {
+    min-height: 70vh;
+    width: 80%;
+    border: 8px solid rgb(129, 187, 174);
+    margin-left: 100px;
+    ;
+    border-radius: 5px;
+    box-shadow: 10px 10px 35px rgba(0, 0, 0.5, 1);
+    position: relative;
+    /* background: url("images/home2.jpeg") center/cover fixed no-repeat; */
+}
+
+.about_container img {
+    margin-top: -15px;
+    width: 100%;
+}
+
+.about_container h3 {
+    font-style: italic;
+    text-indent: 10px;
+}
+
+.feedback {
+    min-height: 80vh;
+    width: 40%;
+    border: 8px solid rgb(129, 187, 174);
+    margin: 4rem auto;
+    border-radius: 5px;
+    box-shadow: 10px 10px 35px rgba(0, 0, 0.5, 1);
+}
+
+form {
+    text-align: center;
+}
+
+input[type=text] {
+    width: 60%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    border: none;
+    border-bottom: 2px solid red;
+}
+
+input[type=email] {
+    width: 60%;
+    padding: 12px 20px;
+    margin: 8px;
+    border: none;
+    border-bottom: 2px solid red;
+}
+
+#feed {
+    width: 60%;
+    padding: 12px 20px;
+    margin: 8px;
+    border: none;
+    border-bottom: 2px solid red;
+}
+
+#submit {
+    height: 40px;
+    width: 20%;
+    border-radius: 12px;
+    background-color: green;
+    color: white;
+    font-size: 20px;
+}
+
+.bottom {
+    background-color: white;
+    height: 3rem;
+    width: 100%;
+}
+
+.sidenav {
+    position: fixed;
+    left: 10px;
+    bottom: 350px;
+    background-color: white;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.sidenav img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+}
+
+
+/* Tap view 768px */
+@media screen and (min-width:700px) and (max-width:999px) {
+    .slideheading {
+        animation: 10s slide infinite linear;
+        font-size: 9.5px;
+    }
+
+    .navigator {
+        height: 60px;
+        font-size: 1.5rem;
+    }
+
+    .navigator img {
+        height: 60px;
+        width: 120px;
+        margin-left: 40px;
+    }
+
+    .navigator ul {
+        font-size: 20px;
+        word-spacing: 80px;
+        margin-right: 40px;
+    }
+
+    .container {
+        min-height: 60vh;
+        width: 90%;
+        margin-left: 30px;
+    }
+
+    .container h1 {
+        font-size: 1.5em;
+        font-weight: bold;
+        margin-left: -300px;
+        margin-top: 100px;
+    }
+
+    span {
+        font-size: 1.5em;
+        margin-left: 150px;
+    }
+
+    .product h1 {
+        font-size: 3em;
+        font-weight: bolder;
+        font-style: italic;
+        font-stretch: extra-expanded;
+        letter-spacing: .2em;
+        text-align: center;
+        text-shadow: 5px 5px 2px gray;
+    }
+
+    .p1 {
+        height: 50vh;
+        width: 35%;
+        margin-left: 7%;
+    }
+
+    .p2 {
+        height: 50vh;
+        width: 35%;
+        float: right;
+        margin-right: 7%;
+    }
+
+    .p3 {
+        height: 50vh;
+        width: 35%;
+        float: left;
+        margin-left: 7%;
+        margin-top: 30px;
+    }
+
+    .p4 {
+        height: 50vh;
+        width: 35%;
+        float: right;
+        margin-right: 7%;
+        margin-top: -460px;
+    }
+
+    .p5 {
+        height: 50vh;
+        width: 35%;
+        float: left;
+        margin-left: 7%;
+        margin-top: 30px;
+    }
+
+    .p6 {
+        height: 50vh;
+        width: 35%;
+        float: right;
+        margin-right: 7%;
+        margin-top: 30px;
+    }
+
+    .p1:hover,
+    .p2:hover,
+    .p3:hover,
+    .p4:hover,
+    .p5:hover,
+    .p6:hover {
+        height: 63vh;
+        width: 37%;
+        height: 300px;
+    }
+
+    .contuct h1 {
+        margin-top: 1100px;
+    }
+
+    .map iframe {
+        margin-left: 10%;
+        height: 400px;
+        width: 80%;
+    }
+
+    .contactdetails {
+        background-color: white;
+        float: left;
+        height: 450px;
+        width: 80%;
+        margin-left: 90px;
+        margin-top: 50px;
+    }
+
+    .contactdetails img {
+        height: 150px;
+        margin-left: 200px;
+    }
+
+    .ch1 {
+        display: none;
+    }
+
+    .contactdetails h4 {
+        font-size: 2em;
+    }
+
+    #about h1 {
+        margin-top: 600px;
+    }
+
+    .about_container {
+        height: 85vh;
+        width: 80%;
+        border: 8px solid rgb(129, 187, 174);
+        margin-left: 100px;
+        border-radius: 5px;
+        box-shadow: 10px 10px 35px rgba(0, 0, 0.5, 1);
+        position: relative;
+        /* background: url("images/home2.jpeg") center/cover fixed no-repeat; */
+    }
+
+    .about_container img {
+        margin-top: -15px;
+        width: 100%;
+    }
+
+    .about_container h3 {
+        font-style: italic;
+        text-indent: 0;
+    }
+
+    .feedback {
+        height: 80vh;
+        width: 60%;
+    }
+}
+
+/* phone view 600px*/
+@media screen and (min-width:500px) and (max-width:699px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    .slideheading {
+        animation: 8s slide infinite linear;
+        font-size: 7.5px;
+    }
+
+    .navigator {
+        height: 60px;
+        font-size: .5rem;
+    }
+
+    .navigator img {
+        height: 60px;
+        width: 120px;
+        margin-left: 40px;
+    }
+
+    .navigator ul {
+        font-size: 20px;
+        word-spacing: 30px;
+        margin-right: 40px;
+    }
+
+    .container {
+        min-height: 50vh;
+        width: 90%;
+        margin-left: 25px;
+    }
+
+    .container h1 {
+        font-size: 1.5em;
+        font-weight: bold;
+        margin-left: -220px;
+        margin-top: 100px;
+    }
+
+    span {
+        font-size: 1.5em;
+        margin-left: 210px;
+    }
+
+    .product h1 {
+        font-size: 3em;
+        font-weight: bolder;
+        font-style: italic;
+        font-stretch: extra-expanded;
+        letter-spacing: .2em;
+        text-align: center;
+        text-shadow: 5px 5px 2px gray;
+    }
+
+    .p1 {
+        height: 40vh;
+        width: 35%;
+        margin-left: 7%;
+    }
+
+    .p2 {
+        height: 40vh;
+        width: 35%;
+        float: right;
+        margin-right: 7%;
+    }
+
+    .p3 {
+        height: 40vh;
+        width: 35%;
+        float: left;
+        margin-left: 7%;
+        margin-top: 30px;
+    }
+
+    .p4 {
+        height: 40vh;
+        width: 35%;
+        float: right;
+        margin-right: 7%;
+        margin-top: -460px;
+    }
+
+    .p5 {
+        height: 40vh;
+        width: 35%;
+        float: left;
+        margin-left: 7%;
+        margin-top: 30px;
+    }
+
+    .p6 {
+        height: 40vh;
+        width: 35%;
+        float: right;
+        margin-right: 7%;
+        margin-top: 30px;
+    }
+
+    .p1:hover,
+    .p2:hover,
+    .p3:hover,
+    .p4:hover,
+    .p5:hover,
+    .p6:hover {
+        height: 63vh;
+        width: 37%;
+        height: 300px;
+    }
+
+    .contuct h1 {
+        margin-top: 1100px;
+    }
+
+    .map iframe {
+        margin-left: 18%;
+        height: 300px;
+        width: 60%;
+    }
+
+    .contactdetails {
+        background-color: white;
+        float: left;
+        height: 450px;
+        width: 80%;
+        margin-left: 50px;
+        margin-top: 10px;
+    }
+
+    .contactdetails img {
+        height: 150px;
+        margin-left: 150px;
+    }
+
+    .ch1 {
+        display: none;
+    }
+
+    .contactdetails h4 {
+        font-size: 2em;
+    }
+
+    #about h1 {
+        margin-top: 500px;
+        font-size: 30px;
+    }
+
+    .about_container {
+        height: 95vh;
+        width: 80%;
+        border: 8px solid rgb(129, 187, 174);
+        margin-left: 50px;
+        border-radius: 5px;
+        box-shadow: 10px 10px 35px rgba(0, 0, 0.5, 1);
+        position: relative;
+        /* background: url("images/home2.jpeg") center/cover fixed no-repeat; */
+    }
+
+    .about_container img {
+        margin-top: -15px;
+        width: 100%;
+    }
+
+    .about_container h3 {
+        font-style: italic;
+        text-indent: -200px;
+    }
+
+    .feedback {
+        height: 80vh;
+        width: 75%;
+    }
+}
